@@ -16,17 +16,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout School House
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
         with:
           repository: elixirschool/school_house
       - name: Checkout Content
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
         with:
           path: content
       - run: mv content/images assets/static/images
       - uses: erlef/setup-beam@v1
         with:
-          otp-version: 25
-          elixir-version: 1.13.4
+          otp-version: "27.3.4.1"
+          elixir-version: "1.18.4"
+          version-type: strict
       - run: mix deps.get
       - run: mix compile
