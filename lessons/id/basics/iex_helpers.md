@@ -2,7 +2,7 @@
   version: "1.0.3",
   title: "Fitur Penunjang IEx",
   excerpt: """
-  
+  Pembantu IEx
   """
 }
 ---
@@ -110,8 +110,8 @@ For example:
 ┃ Enum.each Stream.cycle([1, 2, 3]), &IO.puts(&1)
 ```
 
-And now we can even combine this with the autocomplete features of our shell.
-Imagine we were exploring Map for the first time:
+Dan sekarang kita bahkan dapat menggabungkan ini dengan fitur pelengkapan otomatis dari shell kita.
+Bayangkan kita sedang menjelajahi Map untuk pertama kalinya:
 
 ```elixir
 iex> h Map

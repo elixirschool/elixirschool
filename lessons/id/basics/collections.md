@@ -207,7 +207,7 @@ iex> %{map | foo: "baz"}
 # Pakai `Map.put/3` untuk menambah kunci dan nilai baru
 iex> map = Map.put(map, :foo, "baz")
 %{foo: "baz", hello: "world"}
-# Pakai `Map.put/3` untuk pemaruan kunci
+# Pakai `Map.put/3` untuk pembaruan kunci
 iex> Map.put(map, :foo, "bar")
 %{foo: "bar", hello: "world"}
 ```
